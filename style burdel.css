@@ -1,0 +1,10 @@
+body {
+  font-family: Tahoma, sans-serif;
+  background: #000000;
+  text-align: center;
+  padding: 50px;
+}
+
+img {
+  max-width: 100%;
+}
